@@ -1,0 +1,146 @@
+{
+	"name": "Adam Saegebarth",
+	"contact": {
+		"email": "adam.saegebarth@gmail.com",
+		"phone": "206.565.6916",
+		"location": "Seattle, Washington, United States",
+		"website": "saegey.com",
+		"github": "github.com/saegey",
+		"role": "Senior Software Engineer"
+	},
+	"summary": "Senior Software Engineer with 15+ years of experience delivering scalable web, mobile, and data systems across startups and established companies. I specialize in full-stack development, backend systems, and cloud architecture — bringing products from concept to production with reliability, speed, and impact.",
+	"skills": [
+		"Languages: Ruby, JavaScript/TypeScript, Java, Python, Go",
+		"Frontend: React/React Native, Next.js, Gatsby, TanStack Query, Redux, Zustand",
+		"Backend: Rails, Node.js, Expo, GraphQL, REST APIs",
+		"Data: PostgreSQL, Redis, Elasticsearch, Kafka, DynamoDB, S3, MySQL, Meilisearch, Druid",
+		"Cloud/DevOps: AWS, Heroku, CI/CD, Prometheus, Graphana, Serverless",
+		"Testing: RSpec, Jest/Vitest, Cypress, Playwright, E2E automation",
+		"Architecture: Microservices, event-driven systems, performance optimization"
+	],
+	"experience": [
+		{
+			"company": "Public Vinyl Radio",
+			"role": "Founder & Creative Director",
+			"dates": "Jan 2025 – Present",
+			"location": "Seattle, WA",
+			"bullets": [
+				"Founded and grew Public Vinyl Radio, a creative platform dedicated to 100% vinyl DJ sets blending global sounds, world rhythms, and modern grooves.",
+				"Built open-source DJ playlist management system (Next.js, Docker Compose) with Python FastAPI microservices for audio analysis using Essentia and NumPy.",
+				"Implemented intelligent track ordering using genetic algorithms and greedy optimization for optimal energy flow and harmonic mixing.",
+				"Engineered semantic search using Meilisearch and pgvector with OpenAI embeddings, enabling natural language queries across music metadata.",
+				"Automated metadata enrichment pipeline using ChatGPT API to enhance track information, genres, and descriptive tags.",
+				"Manage full production pipeline: multi-camera video shoots, professional audio capture, editing, color grading, and publishing to YouTube and Mixcloud.",
+				"Designed and launched brand identity (logo, website, social presence), building a niche audience around analog culture and global music discovery."
+			]
+		},
+		{
+			"company": "Visible",
+			"role": "Founding Software Engineer",
+			"dates": "Sep 2024 – Jul 2025",
+			"location": "Seattle, WA",
+			"bullets": [
+				"Took over development from external agency; established in-house workflows, implemented CI/CD pipelines and test coverage tracking from scratch (RSpec, Jest/Vitest).",
+				"Architected social feed system with polymorphic posts and reviews, supporting follows, public/private feeds, and extensible content types—mirroring Twitter-like engagement patterns.",
+				"Built real-time messaging using Stream Chat SDK with public and organization-specific channels; engineered full-stack search across parents, reviews, and organizations (PostgreSQL/pg_search).",
+				"Implemented robust image pipeline: upload, cropping/panning UI, S3 storage, and Imgix integration for on-demand thumbnail generation.",
+				"Designed Rails interactor pattern for chainable business logic with automatic rollback; integrated TanStack Query for intelligent caching and optimistic updates.",
+				"Implemented push notifications with email fallback for critical user interactions, increasing engagement for the 60% of users without push enabled.",
+				"Extended user profiles with interests, communities, and local resources (schools, camps, parks, restaurants); redesigned onboarding flow and tracked KPIs to optimize retention.",
+				"Implemented Sentry for exception tracking; partnered with founder on product strategy, balancing rapid iteration with scalability."
+			]
+		},
+		{
+			"company": "Branch",
+			"role": "Senior Software Engineer",
+			"dates": "Oct 2018 – Apr 2020",
+			"location": "Seattle, WA (joined via Tune acquisition)",
+			"bullets": [
+				"Optimized deep linking template rendering with Redis caching layer, eliminating redundant external calls and reducing response times during traffic spikes up to 12k requests/sec.",
+				"Improved system reliability and uptime by resolving high-latency issues that impacted downstream services during peak loads, ensuring consistent performance at scale.",
+				"Implemented shadow traffic validation using Diffy to ensure parity between legacy and refactored systems, de-risking a major production migration with zero downtime.",
+				"Built event pipeline processing millions of daily user events: JS SDK → API → Kafka → Druid aggregation, powering client analytics (e.g., Journey feature dismissal metrics).",
+				"Developed RESTful API layer on Druid datastore for real-time querying of user interaction analytics across web and mobile.",
+				"Built microservices in Java/Dropwizard and Node.js for user authentication, SSO, and user management across Branch's deep linking and attribution platform.",
+				"Developed frontend features for Branch Management Dashboard using React, Redux, and Flow, including analytics visualizations and account management interfaces.",
+				"Led migration tooling for thousands of Tune accounts into Branch infrastructure (React, Express, Node.js, S3), using shared S3 buckets with JSON schema for bi-directional migration status tracking.",
+				"Architected app grouping logic to map Tune accounts to Branch's platform concept (iOS, Android, Amazon), collaborating with account managers on migration strategy.",
+				"Extended Branch Management Dashboard with ACL rules and third-party agency access controls—critical for Tune client requirements and post-acquisition retention.",
+				"Added Prometheus metrics collection for monitoring and observability across microservices and event pipelines."
+			]
+		},
+		{
+			"company": "Tune",
+			"role": "Software Engineer 3",
+			"dates": "Jun 2014 – Oct 2018",
+			"location": "Seattle, WA",
+			"bullets": [
+				"Built project generator with batteries-included scaffolding for service-oriented architecture: Express, Swagger, observability middleware, log shipping (Datadog), and DRY deployment YAML—reducing service spin-up time and bottlenecks.",
+				"Designed DSL to eliminate boilerplate in backend development, accelerating new service creation across engineering teams.",
+				"Pitched and implemented company's first GraphQL service on AWS Lambda (Serverless + Apollo), replacing poorly-performing in-app messaging API that required multiple calls for simple operations.",
+				"Established continuous deployment pipeline via GitLab CI for serverless microservices.",
+				"Led frontend migration from Rails/Turbolinks/Sprockets to decoupled React + Redux SPA, enabling independent frontend/backend deployments and forcing API-first architecture.",
+				"Built keyword suggestion engine using Elasticsearch for app store optimization (ASO), crawling competitor rankings daily and rotating indices to handle high data ingestion volumes.",
+				"Architected A/B testing platform for app store creatives (icons, screenshots, descriptions), mimicking App Store UI for ad campaigns with Apple/Google approval—directly measuring conversion impact.",
+				"Built recursive data pipeline to crawl and traverse App Store APIs with deterministic logic for complete app metadata collection, correlating featuring events with download spikes.",
+				"Discovered S3 versioning enabled on legacy bucket storing app creatives; implemented lifecycle policies to delete unused versions, saving $30k/month without data loss.",
+				"Designed agency access model for account management, introducing tiered permission system (limited, full access) where none existed—critical for agency/client workflows.",
+				"Refactored API endpoints and schemas to reduce complexity; built comprehensive test coverage for mobile attribution and analytics platform."
+			]
+		},
+		{
+			"company": "Synapse Product Development",
+			"role": "Full-Stack Engineer/Architect",
+			"dates": "Mar 2012 – Apr 2014",
+			"location": "Seattle, WA",
+			"bullets": [
+				"Integrated data from SaaS products (REST, SOAP) and internal systems (LDAP, custom).",
+				"Migrated 50+ engineers from Gitweb → GitLab.",
+				"Deployed CAS for single sign-on across SaaS and internal apps.",
+				"Built new intranet with Rails; supported Django apps.",
+				"Implemented PaaS-like infra for internal service deployment.",
+				"Puppet automation for host mgmt."
+			]
+		},
+		{
+			"company": "SpecTec",
+			"role": "Software Engineer",
+			"dates": "Jun 2009 – Jun 2011",
+			"location": "",
+			"bullets": [
+				"Built virtual warehouse plug-in for maritime vessels & warehouses.",
+				"Web UI for purchase order workflow + vendor quotations.",
+				"Prototyped Django app with RBAC and workflows."
+			]
+		},
+		{
+			"company": "Computer Aid, Inc.",
+			"role": "Software Engineer / Team Lead",
+			"dates": "Mar 2007 – Jun 2009",
+			"location": "",
+			"bullets": [
+				"Virtualized physical servers on ships with VMware; saved Royal Caribbean $100k+.",
+				"Built batch process for uploading ship-building purchase orders.",
+				"Led dev team supporting ERP system across 35 ships."
+			]
+		},
+		{
+			"company": "Hurricane Housing LLC",
+			"role": "Founder, Software Engineer",
+			"dates": "Jan 2005 – Jan 2007",
+			"location": "",
+			"bullets": [
+				"Founded online marketplace for University of Miami student housing.",
+				"Monetized through property listings (direct mail, Facebook ads, email).",
+				"Pivoted to MLS-integrated hosted product for brokers."
+			]
+		}
+	],
+	"education": [
+		{
+			"institution": "University of Miami",
+			"degree": "B.S. Computer Information Systems",
+			"dates": "2001 – 2005"
+		}
+	]
+}
